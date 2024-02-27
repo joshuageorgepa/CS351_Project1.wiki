@@ -1,6 +1,6 @@
 ## YouTube link
 
-## Validation screenshots: 
+## JS validation screenshots: 
 ### Sign In Page
 <img width="389" alt="image" src="https://github.com/joshuageorgepa/CS351_Project1/assets/79168709/03ad7dbd-5620-4f6b-a3f7-b618e9312b2f">
 
