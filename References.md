@@ -5,7 +5,7 @@ http://borg.csueastbay.edu/~grewe/CS351/Mat/JavaScript/JScript4.htm
 • Making the images the same size on the shop page and the home page: 
 https://stackoverflow.com/questions/43028189/how-can-i-make-these-images-same-size-using-bootstrap
 
-• How to unhide a hidden html <p> tag element using JavaScript?: 
+• How to unhide a hidden html `<`p`>` tag element using JavaScript?: 
 https://stackoverflow.com/questions/69930183/how-to-unhide-a-hidden-html-p-tag-element-using-javascript
 
 • Stop form refreshing page on submit: 
