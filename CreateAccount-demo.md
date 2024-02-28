@@ -1,4 +1,4 @@
-## Video
+## YouTube Video demoing the Project 1 Appliance Store website
 [Project1.mov](https://www.youtube.com/watch?v=hUtoCAanJeU)
 
 ## JS validation screenshots: 
